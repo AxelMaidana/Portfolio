@@ -1,0 +1,34 @@
+---
+
+---
+
+<section id="hero" class="min-h-[60vh] flex items-center">
+  <div class="space-y-6" style="max-width: 680px;">
+    <span
+      class="inline-block rounded-full bg-gray-800 text-white px-3 py-1 text-xs uppercase tracking-wider"
+      >Available for work</span
+    >
+    <h1
+      class="text-5xl md:text-6xl font-extrabold leading-tight text-gray-900 dark:text-gray-100"
+      style="line-height:1.05;"
+    >
+      Crafting digital <br />experiences with motion.
+    </h1>
+    <p class="max-w-xl text-lg text-gray-600 dark:text-gray-300">
+      Senior Frontend Engineer specialized in building performant, accessible,
+      and fluid interfaces using Astro, Tailwind & GSAP.
+    </p>
+    <a
+      href="/#projects"
+      class="inline-block bg-indigo-600 text-white px-6 py-3 rounded-md hover:bg-indigo-500 transition"
+      >View Work</a
+    >
+  </div>
+  <div class="hidden lg:block flex-1"></div>
+</section>
+
+<script type="module" is:inline>
+  import { fadeInFromLeft } from "../scripts/gsap-animations";
+  const el = document.querySelector("#hero .space-y-6");
+  if (el) fadeInFromLeft(el, { duration: 0.8 });
+</script>

@@ -1,0 +1,15 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro'
+import Hero from '../components/Hero.astro'
+import InfiniteTechCarousel from '../components/InfiniteTechCarousel.astro'
+import ProjectsGrid from '../components/ProjectsGrid.astro'
+---
+<BaseLayout title="Portfolio">
+  <Hero />
+  <section aria-label="Technologies" class="py-12">
+    <InfiniteTechCarousel />
+  </section>
+  <section aria-label="Projects" class="py-12">
+    <ProjectsGrid />
+  </section>
+</BaseLayout>

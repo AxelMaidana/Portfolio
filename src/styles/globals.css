@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+/* Global tokens can be added here for consistent theming */
+:root {
+  --bg: #0b0b0f;
+  --fg: #e5e7eb;
+}
+
+.container {
+  @apply max-w-6xl mx-auto;
+}
+
+.badge {
+  @apply inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold capitalize bg-gray-100 text-gray-800;
+}
+
+.project-card {
+  @apply border rounded-md p-4 h-full flex flex-col;
+}

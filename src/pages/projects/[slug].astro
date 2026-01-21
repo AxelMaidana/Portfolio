@@ -1,0 +1,28 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro'
+const { slug } = Astro.params
+const project = {
+  slug,
+  title: `Proyecto: ${slug}`,
+  description: 'Descripción breve del proyecto. Detalles de objetivo, enfoque y resultados.',
+  stack: ['React', 'GSAP', 'Tailwind']
+}
+---
+<BaseLayout title={project.title}>
+  <section class="grid grid-cols-1 md:grid-cols-3 gap-6 items-start">
+    <div class="md:col-span-2 p-4 border rounded-md">
+      <h2 class="text-2xl font-bold mb-2">{project.title}</h2>
+      <p class="text-sm text-gray-700 dark:text-gray-300">{project.description}</p>
+      <div class="mt-4 flex flex-wrap gap-2">
+        {project.stack.map(t => <span class="badge">{t}</span>)}
+      </div>
+    </div>
+    <aside class="p-4 border rounded-md h-full">
+      <p class="text-sm">This area is a placeholder for project media, live demo, or repo links.</p>
+      <div class="mt-4">
+        <a href="#" class="badge">Demo</a>
+        <a href="#" class="badge" style="margin-left:6px;">Code</a>
+      </div>
+    </aside>
+  </section>
+</BaseLayout>
