@@ -2,7 +2,7 @@
 
 ---
 
-<section id="hero" class="min-h-[60vh] flex items-center">
+<section id="home" class="container min-h-[100vh] flex items-center">
   <div class="space-y-6" style="max-width: 680px;">
     <span
       class="inline-block rounded-full bg-gray-800 text-white px-3 py-1 text-xs uppercase tracking-wider"
@@ -29,6 +29,6 @@
 
 <script type="module" is:inline>
   import { fadeInFromLeft } from "../scripts/gsap-animations";
-  const el = document.querySelector("#hero .space-y-6");
+  const el = document.querySelector("#home .space-y-6");
   if (el) fadeInFromLeft(el, { duration: 0.8 });
 </script>
